@@ -1,0 +1,19 @@
+.packs{display:flex;gap:6px;margin:18px 0}
+.packs button{flex:1;padding:14px 4px;border-radius:15px;background:#f2f3ef;font-size:14px;color:#223638}
+.packs button[aria-pressed=true]{background:#163c45;color:#fff}
+.ritual,.ritual label,.pauseRow{display:flex;align-items:center;gap:10px}
+.ritual,.pauseRow{justify-content:space-between;padding:12px 0;border-bottom:1px solid #152a3119}
+.ritual label{margin:0;cursor:pointer}
+.ritual small{display:block;margin-top:4px}
+.ritual input[type=time]{width:125px;min-width:0;margin:0;padding:10px 4px}
+.ritual:has(:disabled){opacity:.63}
+#postcard{display:block;width:100%;border-radius:20px;margin:16px 0}
+.pauseRow span,dialog p{overflow-wrap:anywhere}
+.private,.pauseRow{font-size:14px}
+button.weekCard{grid-column:1/-1;display:flex;align-items:center;text-align:left;gap:16px;padding:18px;border-radius:22px;background:#143b43;color:#fff}
+.weekCard span{flex:1;font-size:19px}
+.weekCard small{display:block;color:#c6dedf;margin-top:5px;font-size:13px}
+.weekCard i{width:66px;height:50px;border:3px solid ivory;border-radius:5px;transform:rotate(-7deg);background:radial-gradient(circle at 70% 33%,#fffad6 0 12%,transparent 13%),radial-gradient(ellipse at 0 130%,#326969 0 47%,transparent 48%),radial-gradient(ellipse at 80% 120%,#62979d 0 50%,transparent 51%),linear-gradient(#95d2ff,#ffe3be);transition:transform .25s}
+.weekCard:hover i{transform:rotate(3deg)}
+.sheet .actions{flex-wrap:wrap}
+@media(max-width:480px){.ritual .ico{display:none}.ritual input[type=time]{width:106px}.ritual label{font-size:14px;gap:5px}.packs button{font-size:12px}.weekCard i{display:none}}

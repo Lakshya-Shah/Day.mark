@@ -1,0 +1,100 @@
+:root{--soft:#dfe8ff}
+body{transition:background-color .35s}
+.art,.panorama,.studio{position:relative;overflow:hidden;isolation:isolate;background:var(--soft);border-radius:30px}
+.scenery{position:absolute;inset:0;z-index:-2;width:100%;height:100%;animation:paint .55s ease-out}
+@keyframes paint{from{opacity:.35;scale:1.04}to{opacity:1;scale:1}}
+.birds{animation:drift 7s ease-in-out infinite alternate}
+@keyframes drift{to{translate:16px -9px}}
+.scenes{display:flex;align-items:center;gap:4px;background:#ffffffed;padding:5px 8px;border-radius:30px;box-shadow:0 3px 16px #0b144116}
+.art .scenes,.panorama .scenes{position:absolute;bottom:18px;right:22px}
+.swatch{width:30px;height:30px;display:grid;place-items:center;border-radius:50%}
+.swatch i{display:block;width:19px;height:19px;border-radius:50%;transition:scale .2s}
+.swatch:hover i{scale:1.12}
+.swatch[aria-pressed=true] i{outline:1.5px solid #222;outline-offset:2px}
+.art .stamp{bottom:29px}
+.art .sample{transform:translateY(12%) rotate(-3deg)}
+.sample:hover,.sample:focus-within{transform:translateY(10%)}
+.demo,.teaser,.widgets .next,.choices label:has(:checked){background:var(--soft)}
+body .brand img{display:none}
+.brand:before{content:"";width:1.2em;height:1.2em;border-radius:30%;background:linear-gradient(white,white) center 76%/68% 8% no-repeat,linear-gradient(white,white) center 60%/58% 8% no-repeat,linear-gradient(white,white) center 44%/46% 8% no-repeat,linear-gradient(white,white) center 28%/28% 8% no-repeat,var(--blue)}
+.lead h1{letter-spacing:-.058em}
+.eyebrow i{background:var(--blue)}
+.trio article{transition:translate .3s}
+.trio article:hover{translate:0 -6px}
+.panorama{margin:23px 0;min-height:210px;display:flex;align-items:center}
+.panorama:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--soft) 0%,color-mix(in srgb,var(--soft) 92%,transparent) 28%,transparent 69%);z-index:-1}
+.panotext{padding:30px 3vw;max-width:73%;overflow-wrap:anywhere}
+.panotext small{color:#252e40;font:12px Consolas,monospace;text-transform:uppercase;letter-spacing:.08em}
+.panorama h1{font-size:clamp(34px,4vw,68px);margin:15px 0 22px}
+.panorama .actions button{font-size:14px;padding:11px 17px}
+.panorama .outline{background:#ffffffa6;border-color:#ffffffb0}
+.playicon{border:6px solid transparent;border-left:9px solid white;margin-left:3px}
+.widgets .week{background:#e3f1d6}
+.widgets article{position:relative;overflow:hidden}
+.widgets .streak:after,.widgets .next:after{content:"";position:absolute;right:-15px;top:-20px;width:96px;height:96px;background:repeating-radial-gradient(circle,#55251442 0 1px,transparent 2px 8px);border-radius:50%;opacity:.42;pointer-events:none}
+.widgets .next:after{background:repeating-conic-gradient(from 4deg,var(--blue) 0 3deg,transparent 3deg 16deg);opacity:.14}
+.widgets strong{position:relative;z-index:1}
+.mood{margin-top:28px;padding:20px 22px;background:var(--paper);border-radius:18px}
+.faces{display:flex;align-items:center;justify-content:space-around;gap:4px;margin-top:14px}
+.faces button{display:grid;justify-items:center;font-size:13px;gap:6px;min-width:0;padding:6px 0;color:#505654}
+.faces svg,.faces i{width:clamp(30px,3.2vw,46px);height:auto;border-radius:50%;transition:transform .2s}
+.faces i{display:grid;place-items:center;aspect-ratio:1;background:white;font-size:18px;font-style:normal}
+.faces button:hover svg{transform:translateY(-3px) rotate(-7deg)}
+.faces button[aria-pressed=true]{color:var(--blue);font-weight:600}
+.faces button[aria-pressed=true] svg{outline:2px solid;outline-offset:3px}
+.studio{display:grid;place-items:center;min-height:70svh;padding:36px 18px;margin-top:24px}
+.studio .scenery{width:152%;height:124%;left:-19%;top:-16%}
+.clockcard{width:min(100%,440px);min-width:0;text-align:center;border-radius:28px;padding:26px 32px;background:#ffffffef;backdrop-filter:blur(14px);box-shadow:0 18px 65px #1926432e}
+.clockcard .line b{font-size:21px;letter-spacing:-.055em}
+.clockcard .scenes{box-shadow:none}
+.dial{display:grid;place-items:center;width:min(245px,95%);aspect-ratio:1;border-radius:50%;margin:22px auto 28px;background:conic-gradient(var(--blue) var(--elapsed,0%),var(--soft) 0);position:relative}
+.dial:before{content:"";position:absolute;inset:14px;border-radius:50%;background:repeating-conic-gradient(#191e3940 0 1deg,transparent 1deg 6deg)}
+.dial div{display:grid;place-content:center;width:82%;aspect-ratio:1;border-radius:50%;position:relative;background:white}
+.dial strong{font:500 clamp(45px,5.5vw,65px)/1.2 Arial;letter-spacing:-.07em;font-variant-numeric:tabular-nums}
+.length,.clockcard .actions{display:flex;align-items:center;justify-content:center;gap:8px;margin:18px 0}
+.length button{border-radius:24px;padding:9px 12px;font-size:14px;white-space:nowrap}
+.length button[aria-pressed=true]{background:var(--soft);color:var(--blue);font-weight:600}
+.clockcard select{margin-left:10px;font-size:14px;max-width:58%}
+.clockcard .actions button{font-size:15px;padding:11px 16px}
+.clockcard .actions .link{padding-inline:6px}
+.clockcard>small{font-size:13px}
+.mini{position:fixed;bottom:18px;right:18px;z-index:8;background:#191b21;color:white;padding:13px 18px;border-radius:32px;box-shadow:0 6px 20px #101a3022;font-size:14px}
+.mini b{margin-inline:5px;font-variant-numeric:tabular-nums}
+@media(max-width:950px){.inside{flex-wrap:wrap}.inside nav{order:3;width:100%;justify-content:space-between}.panotext{max-width:80%}.panorama .scenery{width:122%;left:-19%}.studio .scenery{width:205%;left:-56%}}
+@media(max-width:680px){
+.inside nav{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;font-size:14px}
+.inside nav button{padding:7px 0;border-radius:22px}
+.inside nav .selected{background:var(--soft)}
+.panorama{align-items:start;min-height:242px;border-radius:22px;margin:14px 0}
+.panorama:after{background:linear-gradient(160deg,var(--soft) 0%,color-mix(in srgb,var(--soft) 90%,transparent) 26%,transparent 65%)}
+.panorama .scenery{width:185%;left:-50%;top:8%;height:94%}
+.panotext{padding:20px;max-width:100%}
+.panotext small{font-size:11px}
+.panotext h1{margin:10px 0 16px;font-size:clamp(29px,7.8vw,42px);max-width:85%}
+.panotext .actions{gap:6px}
+.panorama .actions button{font-size:12px;padding:9px 11px}
+.panorama .outline{background:#fffe}
+.panorama .scenes,.art .scenes{bottom:12px;right:12px}
+.scenes{gap:1px;padding:4px}
+.art .stamp{font-size:9px;bottom:24px;left:18px}
+.mood{padding:14px 8px}.mood .line{padding-inline:4px;font-size:14px}
+.faces button{font-size:11px}.faces i,.faces svg{width:27px}
+.studio{padding:18px 10px 80px;min-height:0;display:block}
+.clockcard{margin:auto;padding:16px 12px}
+.clockcard .line b{font-size:17px}
+.clockcard .line{gap:5px}
+.length{gap:3px}.length button{padding:9px 7px;font-size:13px}
+.dial{width:min(82%,230px)}.dial strong{font-size:clamp(37px,12vw,56px)}.dial small{font-size:12px}
+.clockcard .actions button{padding:11px 12px;font-size:14px}
+.studio .scenery{width:320%;left:-170%}
+}
+@media(max-width:375px){.clockcard select{margin:8px 0;max-width:100%}.mood small{display:none}.panotext{padding:15px}.panorama .actions button{font-size:11px}.length button{padding-inline:5px}.panotext h1{max-width:95%}}
+
+.studio .birds{display:none}
+
+@media(max-width:680px){
+.panorama .birds{display:none}
+.panorama .scenery{top:0;height:100%}
+.panorama .panotext{padding-right:10px}
+.dial small{font-size:12px}
+}
