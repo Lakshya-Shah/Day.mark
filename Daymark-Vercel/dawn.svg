@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 760" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#9fbaff"/><stop offset=".55" stop-color="#fce4c5"/><stop offset="1" stop-color="#fac587"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ff692d"/><stop offset="1" stop-color="#ffc351"/></linearGradient>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".66" numOctaves="3" stitchTiles="stitch"/></filter></defs>
+<rect width="720" height="760" fill="url(#sky)"/>
+<circle cx="456" cy="236" r="139" fill="url(#sun)"/>
+<g stroke="#1a2855" stroke-width="3" fill="none"><path d="M116 194q16 -5 24 6q5 -17 22 -21m7 -26q10 -3 16 6q4 -11 16 -13m-3 61q11 -4 19 5q4 -10 13 -12"/></g>
+<path d="M0 350Q210 413 382 313T720 221V760H0" fill="#8399ef"/>
+<path d="M0 242C281 277 246 473 720 345V760H0" fill="#4965e4"/>
+<path d="M0 480C345 507 471 265 720 308V760H0" fill="#2443c3"/>
+<path d="M0 401Q120 390 408 518T720 541V760H0" fill="#182b92"/>
+<path d="M0 619C318 510 521 555 720 416V760H0" fill="#10216c"/>
+<g fill="none" stroke="#768cf7" stroke-width="1.4" opacity=".68"><path d="M0 624C318 510 521 555 720 419"/><path d="M0 632C318 522 521 565 720 429"/><path d="M0 640C318 534 521 575 720 439"/><path d="M0 648C318 546 521 585 720 449"/><path d="M0 656C318 558 521 595 720 459"/><path d="M0 664C318 570 521 605 720 469"/><path d="M0 672C318 582 521 615 720 479"/><path d="M0 680C318 594 521 625 720 489"/><path d="M0 688C318 606 521 635 720 499"/><path d="M0 696C318 618 521 645 720 509"/><path d="M0 704C318 630 521 655 720 519"/><path d="M0 712C318 642 521 665 720 529"/><path d="M0 720C318 654 521 675 720 539"/><path d="M0 728C318 666 521 685 720 549"/><path d="M0 736C318 678 521 695 720 559"/><path d="M0 744C318 690 521 705 720 569"/><path d="M0 752C318 702 521 715 720 579"/><path d="M0 760C318 714 521 725 720 589"/><path d="M0 768C318 726 521 735 720 599"/><path d="M0 776C318 738 521 745 720 609"/><path d="M0 784C318 750 521 755 720 619"/><path d="M0 792C318 762 521 765 720 629"/><path d="M0 800C318 774 521 775 720 639"/><path d="M0 808C318 786 521 785 720 649"/><path d="M0 816C318 798 521 795 720 659"/><path d="M0 824C318 810 521 805 720 669"/><path d="M0 832C318 822 521 815 720 679"/><path d="M0 840C318 834 521 825 720 689"/><path d="M0 848C318 846 521 835 720 699"/><path d="M0 856C318 858 521 845 720 709"/></g>
+<rect filter="url(#grain)" width="100%" height="100%" opacity=".19" style="mix-blend-mode:multiply"/>
+</svg>
